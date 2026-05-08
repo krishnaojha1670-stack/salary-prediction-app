@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment (agar use karo future me)
+venv/
+env/
+.venv/
+
+# Streamlit config (optional ignore)
+.streamlit/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment variables (future use)
+.env
+
+# Temporary files
+*.tmp

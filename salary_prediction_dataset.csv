@@ -1,0 +1,51 @@
+Age,Experience_Years,Education,Job_Role,Department,City_Tier,Salary_INR
+23,1,B.Tech,Junior Developer,IT,1,420000
+26,3,B.Tech,Software Engineer,IT,1,680000
+29,5,M.Tech,Senior Developer,IT,1,1100000
+32,8,M.Tech,Tech Lead,IT,1,1600000
+35,10,MBA,Product Manager,IT,1,2000000
+38,13,M.Tech,Engineering Manager,IT,1,2800000
+42,17,M.Tech,VP Engineering,IT,1,4200000
+24,2,B.Com,Accountant,Finance,2,360000
+27,4,MBA,Finance Analyst,Finance,1,780000
+30,6,MBA,Senior Analyst,Finance,1,1200000
+33,9,CA,Finance Manager,Finance,1,1800000
+36,12,MBA,VP Finance,Finance,1,2600000
+40,16,CA,CFO,Finance,1,5000000
+25,2,BBA,HR Executive,HR,2,320000
+28,4,MBA,HR Manager,HR,2,620000
+31,7,MBA,Senior HR Manager,HR,1,980000
+35,11,MBA,HR Director,HR,1,1700000
+22,1,B.Tech,Data Analyst,IT,2,450000
+25,3,M.Sc,Data Scientist,IT,1,850000
+28,5,M.Tech,Senior Data Scientist,IT,1,1400000
+31,8,Ph.D,ML Engineer,IT,1,1900000
+34,10,Ph.D,Principal Scientist,IT,1,2700000
+26,3,BBA,Marketing Executive,Marketing,2,380000
+29,5,MBA,Marketing Manager,Marketing,2,780000
+32,8,MBA,Senior Manager,Marketing,1,1300000
+36,12,MBA,Marketing Director,Marketing,1,2200000
+27,4,B.Tech,QA Engineer,IT,3,480000
+30,6,M.Tech,Senior QA,IT,2,760000
+33,9,M.Tech,QA Lead,IT,1,1100000
+24,1,BCA,Junior Developer,IT,3,300000
+27,3,MCA,Software Developer,IT,3,500000
+30,6,MCA,Senior Developer,IT,2,850000
+34,9,MCA,Tech Lead,IT,2,1300000
+28,5,MBA,Business Analyst,IT,1,950000
+31,7,MBA,Senior BA,IT,1,1400000
+35,11,MBA,Product Owner,IT,1,2100000
+29,6,M.Tech,DevOps Engineer,IT,1,1200000
+32,9,M.Tech,Senior DevOps,IT,1,1800000
+36,13,M.Tech,Cloud Architect,IT,1,2900000
+40,18,M.Tech,Enterprise Architect,IT,1,4000000
+26,4,B.Sc,Operations Executive,Operations,3,350000
+29,6,MBA,Operations Manager,Operations,2,720000
+33,10,MBA,Senior Ops Manager,Operations,1,1400000
+37,14,MBA,Operations Director,Operations,1,2300000
+23,1,B.Com,Finance Trainee,Finance,3,280000
+25,2,B.Com,Accounts Executive,Finance,3,380000
+28,4,MBA,Financial Analyst,Finance,2,650000
+31,7,CFA,Investment Analyst,Finance,1,1600000
+35,12,CFA,Portfolio Manager,Finance,1,3200000
+45,22,MBA,CEO,Management,1,8500000
